@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morad Elgattaoui - Data Analyst</title>
+<style>
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== Body ===== */
+body {
+  background: #121212;
+  color: #e0e0e0;
+  scroll-behavior: smooth;
+}
+
+/* ===== Navbar ===== */
+nav {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #1f1c2c, #928dab);
+  color: #fff;
+  padding: 15px 50px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  z-index: 1000;
+  border-bottom: 2px solid #ffd700;
+}
+nav .logo { font-weight: bold; font-size: 1.6em; color: #ffd700; }
+nav ul { list-style: none; display: flex; gap: 20px; }
+nav ul li a { color: #e0e0e0; text-decoration: none; font-weight: 500; transition: 0.3s; }
+nav ul li a:hover { color: #ffd700; }
+
+/* ===== Sections ===== */
+.section {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+/* ===== Profile ===== */
+.profile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+.profile img {
+  width: 220px;
+  border-radius: 50%;
+  border: 5px solid #ffd700;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 20px rgba(255, 215, 0, 0.4);
+}
+.profile img:hover { transform: scale(1.1) rotate(3deg); box-shadow: 0 8px 30px rgba(255, 215, 0, 0.6); }
+.profile-info { max-width: 600px; }
+.profile-info h1 { font-size: 2.5em; margin-bottom: 10px; color: #ffd700; }
+.profile-info h3 { font-size: 1.4em; margin-bottom: 15px; color: #e0e0e0; }
+.profile-info p { font-size: 1.1em; line-height: 1.6; color: #ccc; }
+
+/* ===== Skills ===== */
+.skills-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+.skill h4 { margin-bottom: 5px; color: #ffd700; }
+.skill-bar {
+  width: 100%; height: 20px;
+  background: #333;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.skill-level {
+  height: 100%;
+  background: linear-gradient(90deg, #ffd700, #ff8c00);
+  width: 0;
+  border-radius: 10px;
+  transition: width 1.5s ease-in-out;
+}
+
+/* ===== Projects ===== */
+.projects-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.project-card {
+  background: #1e1e2f;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 15px rgba(255, 215, 0, 0.2);
+  flex: 1 1 250px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 8px 25px rgba(255, 215, 0, 0.6);
+}
+.project-card h3 { color: #ffd700; margin-bottom: 10px; }
+
+/* ===== Contact ===== */
+.contact a { color: #ffd700; text-decoration: none; }
+.contact a:hover { text-decoration: underline; }
+
+/* ===== Responsive ===== */
+@media(max-width: 768px){
+  .profile { flex-direction: column; text-align: center; }
+  nav { flex-direction: column; gap: 10px; }
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="logo">Morad</div>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Profile Section -->
+<section id="about" class="section profile">
+  <img src="profile.jpg" alt="Morad Elgattaoui">
+  <div class="profile-info">
+    <h1>Morad Elgattaoui</h1>
+    <h3>Data Analyst</h3>
+    <p>Passionate about turning raw data into actionable insights. Skilled in Python, SQL, Excel, and Data Visualization. Ready to make data-driven decisions for business growth.</p>
+  </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="section skills">
+  <h2>Skills</h2>
+  <div class="skills-container">
+    <div class="skill">
+      <h4>Python</h4>
+      <div class="skill-bar"><div class="skill-level" data-width="90%"></div></div>
+    </div>
+    <div class="skill">
+      <h4>SQL</h4>
+      <div class="skill-bar"><div class="skill-level" data-width="85%"></div></div>
+    </div>
+    <div class="skill">
+      <h4>Excel</h4>
+      <div class="skill-bar"><div class="skill-level" data-width="95%"></div></div>
+    </div>
+    <div class="skill">
+      <h4>Power BI</h4>
+      <div class="skill-bar"><div class="skill-level" data-width="80%"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="section projects">
+  <h2>Projects</h2>
+  <div class="projects-container">
+    <div class="project-card">
+      <h3>Football Data Analysis</h3>
+      <p>Analyzed player and match statistics to identify trends and patterns.</p>
+    </div>
+    <div class="project-card">
+      <h3>Sales Dashboard</h3>
+      <p>Created interactive dashboards using Power BI to track sales performance.</p>
+    </div>
+    <div class="project-card">
+      <h3>Customer Segmentation</h3>
+      <p>Segmented customers using clustering techniques to improve marketing strategy.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section contact">
+  <h2>Contact Me</h2>
+  <p>Email: elgattaouimorad38@gmail.com</p>
+  <p>LinkedIn: <a href="#">linkedin.com/in/morad</a></p>
+  <p>GitHub: <a href="#">github.com/morad</a></p>
+</section>
+
+<script>
+// Animate skill bars when visible
+window.addEventListener('scroll', () => {
+  const skills = document.querySelectorAll('.skill-level');
+  const trigger = window.innerHeight / 5 * 4;
+  skills.forEach(skill => {
+    const top = skill.getBoundingClientRect().top;
+    if(top < trigger){
+      skill.style.width = skill.getAttribute('data-width');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
